@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Solo los usuarios con sesión iniciada pueden leer y escribir.
+    match /servicios/{servicio} {
+      allow read, delete: if request.auth != null;
+      allow create, update: if request.auth != null
+        && request.resource.data.nombre is string
+        && request.resource.data.nombre.size() > 0
+        && request.resource.data.nombre.size() <= 60
+        && request.resource.data.ambiente in ['Producción', 'Pruebas']
+        && request.resource.data.estado in ['En línea', 'Con aviso', 'Con falla']
+        && request.resource.data.presupuestoMensual is number
+        && request.resource.data.presupuestoMensual >= 0
+        && request.resource.data.gastoActual is number
+        && request.resource.data.gastoActual >= 0;
+    }
+  }
+}

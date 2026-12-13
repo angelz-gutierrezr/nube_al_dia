@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "7086183915",
+    "project_id": "nube-al-dia",
+    "storage_bucket": "nube-al-dia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:7086183915:android:d022ae044924b5bfdd75ae",
+        "android_client_info": {
+          "package_name": "com.azgr.nube_al_dia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDQVWasG8PheM1jLwWOF52g4JW0t68TWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
