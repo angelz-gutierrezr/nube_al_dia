@@ -1,10 +1,7 @@
 # Nube al Día — guía para compilar la app
 
 App en Flutter con un CRUD de servicios monitoreados sobre Cloud Firestore
-(Firebase) e inicio de sesión con Firebase Authentication.
-
-> Este código no se compiló en el entorno donde se escribió. Si `flutter analyze`
-> marca avisos menores, `dart fix --apply` corrige la mayoría.
+(Firebase) e inicio de sesión con Firebase Authentication como parte del proyecto Integrador etapa 3 - UVM.
 
 ## 1. Requisitos
 
@@ -73,15 +70,6 @@ docker run -it --rm -p 8000:8000 opensecurity/mobile-security-framework-mobsf:la
 
 Abre http://localhost:8000, entra con `mobsf` / `mobsf` y sube el APK.
 
-## 7. Repositorio
-
-```bash
-git init
-git add .
-git commit -m "Nube al Día: CRUD de servicios con Firebase"
-git remote add origin https://github.com/TU_USUARIO/nube_al_dia.git
-git push -u origin main
-```
 
 ## Estructura del código
 
